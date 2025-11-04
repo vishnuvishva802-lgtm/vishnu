@@ -1,0 +1,9 @@
+a{
+    text-decoration: none;
+    color: blue;
+    cursor: pointer;
+}
+menu,li{
+    margin: 5px;
+    padding: 5px;
+}
